@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.qodo/
+data/
+*.py[cod]
+*.parquet
+*.zip
+people.csv
+venues.csv
+*.docx
+*.pdf
+.streamlit/secrets.toml
